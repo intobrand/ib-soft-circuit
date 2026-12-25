@@ -1,0 +1,458 @@
+{
+  "name": "soft-circuit",
+  "version": "1.1.1",
+  "count": 30,
+  "models": [
+    {
+      "slug": "ai-prompt",
+      "title": "AI Prompt",
+      "files": {
+        "light": "assets/png/light/ai-prompt.png"
+      },
+      "sha256": {
+        "light": "5637020d30f1ff86bdcfeec0397f17aaa39c2e4bf4b42b951f238b83dfaa95e8"
+      },
+      "portable_glb": {
+        "path": "assets/glb/light/ai-prompt.glb",
+        "role": "portable-glb",
+        "sha256": "945e535dedbcbfabf2bc89a779cf3c03d0c2a396fbf24bad06b782459b22f3a6"
+      }
+    },
+    {
+      "slug": "compute",
+      "title": "Compute",
+      "files": {
+        "light": "assets/png/light/compute.png"
+      },
+      "sha256": {
+        "light": "6870721c72139abd3f9554a65a6eba8c80dfd9eae48d0cf908d546b5d4fec915"
+      },
+      "portable_glb": {
+        "path": "assets/glb/light/compute.glb",
+        "role": "portable-glb",
+        "sha256": "85cf50a3109f9aa0bd68560dc0e815d66844cf51c8cef4e787ad7d1fa05ff77f"
+      }
+    },
+    {
+      "slug": "speech-transcription",
+      "title": "Speech transcription",
+      "files": {
+        "light": "assets/png/light/speech-transcription.png"
+      },
+      "sha256": {
+        "light": "a4d73a1447a1a42eb62fca109557b010a5f7e92b8d4418d870558f25b9da5e65"
+      },
+      "portable_glb": {
+        "path": "assets/glb/light/speech-transcription.glb",
+        "role": "portable-glb",
+        "sha256": "bdcc03309acda12cfb85470a67928065efcd0f7219aa4dc5dc2943abf1cdcdc3"
+      }
+    },
+    {
+      "slug": "cloud-upload",
+      "title": "Cloud upload",
+      "files": {
+        "light": "assets/png/light/cloud-upload.png"
+      },
+      "sha256": {
+        "light": "158a37fee2033b3157de611747b53628798316fb11799543c488086908ec841c"
+      },
+      "portable_glb": {
+        "path": "assets/glb/light/cloud-upload.glb",
+        "role": "portable-glb",
+        "sha256": "2c420bfc158786ea45637edd173104dbcddedbb07b9152ab5a734c77ea78cdae"
+      }
+    },
+    {
+      "slug": "network",
+      "title": "Network",
+      "files": {
+        "light": "assets/png/light/network.png"
+      },
+      "sha256": {
+        "light": "8e74e6dc6d85143960321f3959fa9f7289aed8a77e6822bdacdc6b7b9e94ee61"
+      },
+      "portable_glb": {
+        "path": "assets/glb/light/network.glb",
+        "role": "portable-glb",
+        "sha256": "6e6df73ffdb7d8e76a635884525990e122ea62b01977c016898486cc587183a2"
+      }
+    },
+    {
+      "slug": "dashboard",
+      "title": "Dashboard",
+      "files": {
+        "light": "assets/png/light/dashboard.png"
+      },
+      "sha256": {
+        "light": "4a7f96aaa653b651f8d7486407970833f6f81233148a93c03f37e09c62c96375"
+      },
+      "portable_glb": {
+        "path": "assets/glb/light/dashboard.glb",
+        "role": "portable-glb",
+        "sha256": "e7444a12b298a99e9bcb694d840915990f72a4eeeeced1720af504e57d336d51"
+      }
+    },
+    {
+      "slug": "analytics-report",
+      "title": "Analytics report",
+      "files": {
+        "light": "assets/png/light/analytics-report.png"
+      },
+      "sha256": {
+        "light": "0c07bb1db25c35755cc7f346b2e7d78a6e320cc6104a1ced7795f242b244482e"
+      },
+      "portable_glb": {
+        "path": "assets/glb/light/analytics-report.glb",
+        "role": "portable-glb",
+        "sha256": "e6c51f86693a7559c096639ea852810885a468b5d063fe21a47bf66fbe90225c"
+      }
+    },
+    {
+      "slug": "growth",
+      "title": "Growth",
+      "files": {
+        "light": "assets/png/light/growth.png"
+      },
+      "sha256": {
+        "light": "42ecf868219b06fd416684ad4162bff6240e67578e3588e55672ca159a274811"
+      },
+      "portable_glb": {
+        "path": "assets/glb/light/growth.glb",
+        "role": "portable-glb",
+        "sha256": "1885514cf390ad6b2f1b0f59b7180c2f816c9089c8298c3f2a67c77be9032775"
+      }
+    },
+    {
+      "slug": "result-filtering",
+      "title": "Result filtering",
+      "files": {
+        "light": "assets/png/light/result-filtering.png"
+      },
+      "sha256": {
+        "light": "e897c0b42029de68923ef0ffb93346b3ebb48f8f41b83787ca3e69e6e244ef48"
+      },
+      "portable_glb": {
+        "path": "assets/glb/light/result-filtering.glb",
+        "role": "portable-glb",
+        "sha256": "052724b659de93642ec666cda33127f8692eecae86e4b0729283330985e96ab6"
+      }
+    },
+    {
+      "slug": "goal",
+      "title": "Goal",
+      "files": {
+        "light": "assets/png/light/goal.png"
+      },
+      "sha256": {
+        "light": "7602abef31797abaa0328aaeab7b33de8f753963d1ab4b3e6cf3276ed7b19c1e"
+      },
+      "portable_glb": {
+        "path": "assets/glb/light/goal.glb",
+        "role": "portable-glb",
+        "sha256": "ab423e2495fa4d5637c3879b94e3e3cf619123b7b61d1990ce043697f00b030c"
+      }
+    },
+    {
+      "slug": "calendar",
+      "title": "Calendar",
+      "files": {
+        "light": "assets/png/light/calendar.png"
+      },
+      "sha256": {
+        "light": "380bba848d76e05db58d3f372f90bd80bdce81d84380406deadee3cbd8c7bcd0"
+      },
+      "portable_glb": {
+        "path": "assets/glb/light/calendar.glb",
+        "role": "portable-glb",
+        "sha256": "31d7cdb2525bfd13bd799b378455939fcd4a6f7f739c09b13c60553f79f9c5d2"
+      }
+    },
+    {
+      "slug": "notification",
+      "title": "Notification",
+      "files": {
+        "light": "assets/png/light/notification.png"
+      },
+      "sha256": {
+        "light": "ae5ffbdac9511fea644f787346b44613e73458bea0bf1237cb49d486659be2f7"
+      },
+      "portable_glb": {
+        "path": "assets/glb/light/notification.glb",
+        "role": "portable-glb",
+        "sha256": "255cdec85075c72b109abb9c138391667c29669ad2a9033158b3253edb20a807"
+      }
+    },
+    {
+      "slug": "campaign",
+      "title": "Campaign",
+      "files": {
+        "light": "assets/png/light/campaign.png"
+      },
+      "sha256": {
+        "light": "951e4f17c921923a105fccbe09d7ae92928b7d8655c1703479b71a54201b6f87"
+      },
+      "portable_glb": {
+        "path": "assets/glb/light/campaign.glb",
+        "role": "portable-glb",
+        "sha256": "d632878d4e6934163bd86e715a7eae57e97851d2bc12b7cfba0b21827e24fb2a"
+      }
+    },
+    {
+      "slug": "product-launch",
+      "title": "Product launch",
+      "files": {
+        "light": "assets/png/light/product-launch.png"
+      },
+      "sha256": {
+        "light": "96dc10f24c1f9ff9f098366a08729f7dd63365f0136b002257e072d5dbaf3375"
+      },
+      "portable_glb": {
+        "path": "assets/glb/light/product-launch.glb",
+        "role": "portable-glb",
+        "sha256": "c5db3987c2bdb70781ed90937bb8c831c5f095ce636f46d656e5685c9b21f9af"
+      }
+    },
+    {
+      "slug": "settings",
+      "title": "Settings",
+      "files": {
+        "light": "assets/png/light/settings.png"
+      },
+      "sha256": {
+        "light": "c380780913fc365e8694476847585e772de69e538399909c058a8bf40aff5554"
+      },
+      "portable_glb": {
+        "path": "assets/glb/light/settings.glb",
+        "role": "portable-glb",
+        "sha256": "9fa445e51057b297f94dfad5cef119a939ad859da23c1a3de99832ae0a2aa906"
+      }
+    },
+    {
+      "slug": "blockchain",
+      "title": "Blockchain",
+      "files": {
+        "light": "assets/png/light/blockchain.png"
+      },
+      "sha256": {
+        "light": "f2c334e3af631b797533b84797e1d701d3130a3ddeb15aa11e368ceccf71fd22"
+      },
+      "portable_glb": {
+        "path": "assets/glb/light/blockchain.glb",
+        "role": "portable-glb",
+        "sha256": "be8c473356c496bab5759dea71da6bfd4463e197bde85f83fefec039e396d751"
+      }
+    },
+    {
+      "slug": "token",
+      "title": "Token",
+      "files": {
+        "light": "assets/png/light/token.png"
+      },
+      "sha256": {
+        "light": "11bea21a325107713059ac041667cb174691c9cc81ccd93e5d5f8ed6e0cc2677"
+      },
+      "portable_glb": {
+        "path": "assets/glb/light/token.glb",
+        "role": "portable-glb",
+        "sha256": "f10001bf7e494f40597f27e957a2d3d67262d3bb3b0e8ddf49e212d7ded51e54"
+      }
+    },
+    {
+      "slug": "dao-voting",
+      "title": "DAO voting",
+      "files": {
+        "light": "assets/png/light/dao-voting.png"
+      },
+      "sha256": {
+        "light": "3453a3f9ff729f526ae1bb8b55bfc0a675f0aaaa7a88eecfd742c53f097fc2ed"
+      },
+      "portable_glb": {
+        "path": "assets/glb/light/dao-voting.glb",
+        "role": "portable-glb",
+        "sha256": "f9e3a07c07961a7cb6d194762c974774a5b351efe79f13f1cb6a6ff0d49a1ed2"
+      }
+    },
+    {
+      "slug": "cross-chain-exchange",
+      "title": "Cross-chain exchange",
+      "files": {
+        "light": "assets/png/light/cross-chain-exchange.png"
+      },
+      "sha256": {
+        "light": "31d629cd3b97cbe9b24626eae640cabf35ef85829b5b1348f4290a91d64ef767"
+      },
+      "portable_glb": {
+        "path": "assets/glb/light/cross-chain-exchange.glb",
+        "role": "portable-glb",
+        "sha256": "764175f13df9ee1e879cbdb260d4c4c706b4b7d541e569177fd7c1c4dd0c252d"
+      }
+    },
+    {
+      "slug": "security",
+      "title": "Security",
+      "files": {
+        "light": "assets/png/light/security.png"
+      },
+      "sha256": {
+        "light": "29c311aa70f9ed853733ab79af856bf01d5a9ce46539d2267722625c26d28134"
+      },
+      "portable_glb": {
+        "path": "assets/glb/light/security.glb",
+        "role": "portable-glb",
+        "sha256": "3aac1c80b598511d2b1bcf200c2e83963bf5a3e86babafadf04c972217fc2436"
+      }
+    },
+    {
+      "slug": "ai-image-recognition",
+      "title": "AI image recognition",
+      "files": {
+        "light": "assets/png/light/ai-image-recognition.png"
+      },
+      "sha256": {
+        "light": "514bbee3ee6e6c9c526791804dbde604eca4b7c5bc6d45bf9c6e98ca45aca3d2"
+      },
+      "portable_glb": {
+        "path": "assets/glb/light/ai-image-recognition.glb",
+        "role": "portable-glb",
+        "sha256": "4b773ee5e7712b9ce6c9bc66623e062eed92fec74b225647d9c3dca3a3b3b7c4"
+      }
+    },
+    {
+      "slug": "model-training",
+      "title": "Model training",
+      "files": {
+        "light": "assets/png/light/model-training.png"
+      },
+      "sha256": {
+        "light": "d6b8a8b9e296f5de6218ba4f3d8e1313cfb592fa491c87c2fc723dced62c60a0"
+      },
+      "portable_glb": {
+        "path": "assets/glb/light/model-training.glb",
+        "role": "portable-glb",
+        "sha256": "46cc636b7474b92f8e1d45570f88e2c2cf591587abab6c38a6fe23d813e42f11"
+      }
+    },
+    {
+      "slug": "agent-orchestration",
+      "title": "Agent orchestration",
+      "files": {
+        "light": "assets/png/light/agent-orchestration.png"
+      },
+      "sha256": {
+        "light": "15e2870f191de61b535a8d70e72a341653f65a8266fb5964297462f698c7f5c5"
+      },
+      "portable_glb": {
+        "path": "assets/glb/light/agent-orchestration.glb",
+        "role": "portable-glb",
+        "sha256": "e38601d867456bdc5828a2f6a6a98c9943f92c9e3532bab521b5f8baecaff648"
+      }
+    },
+    {
+      "slug": "api-key",
+      "title": "API key",
+      "files": {
+        "light": "assets/png/light/api-key.png"
+      },
+      "sha256": {
+        "light": "3bb3b25c729ab7ee0559e2bbe9d85c23b1931680ce1d9593560ff8b47e79cd10"
+      },
+      "portable_glb": {
+        "path": "assets/glb/light/api-key.glb",
+        "role": "portable-glb",
+        "sha256": "0a9428ddadb781ce8f633739bb1e606c8485afe5031d8e44c26daed017aaa934"
+      }
+    },
+    {
+      "slug": "subscription-billing",
+      "title": "Subscription billing",
+      "files": {
+        "light": "assets/png/light/subscription-billing.png"
+      },
+      "sha256": {
+        "light": "9c7f58cdf05176c9cd08ffbd109e2eeb8c2db18e3d62a8ae2ae52c262efb3118"
+      },
+      "portable_glb": {
+        "path": "assets/glb/light/subscription-billing.glb",
+        "role": "portable-glb",
+        "sha256": "ca7a96828e5e11a093b346ba1a6a37768da1f4057e0dfaec48120f53953ac2db"
+      }
+    },
+    {
+      "slug": "team-permissions",
+      "title": "Team permissions",
+      "files": {
+        "light": "assets/png/light/team-permissions.png"
+      },
+      "sha256": {
+        "light": "2f07226cb5fefb0bbea1228bede94ae8d9056a8df7751143204e475f19c07121"
+      },
+      "portable_glb": {
+        "path": "assets/glb/light/team-permissions.glb",
+        "role": "portable-glb",
+        "sha256": "3eff7645d415a2e2682333a44948fb14bcd0b3c2f8ccdad5a253db120b238d23"
+      }
+    },
+    {
+      "slug": "workflow-automation",
+      "title": "Workflow automation",
+      "files": {
+        "light": "assets/png/light/workflow-automation.png"
+      },
+      "sha256": {
+        "light": "2fbc9602dfc5ea9fac2d8218526ed38a3a93aaba354c7a54b4d1e4c8d4c7aaa2"
+      },
+      "portable_glb": {
+        "path": "assets/glb/light/workflow-automation.glb",
+        "role": "portable-glb",
+        "sha256": "a1a1626c53212d4459d1366844aaee1f170a601a418758fd66c2c6f921c9c078"
+      }
+    },
+    {
+      "slug": "database-sync",
+      "title": "Database sync",
+      "files": {
+        "light": "assets/png/light/database-sync.png"
+      },
+      "sha256": {
+        "light": "40ec464a2baf0d790caf48f2fc5644685ecaabace8dd1da3420872249043f1a8"
+      },
+      "portable_glb": {
+        "path": "assets/glb/light/database-sync.glb",
+        "role": "portable-glb",
+        "sha256": "ca1b413b131a519e04c5051f4441fbe8988e5bfd6d10c8e30e79f7554d9c7a81"
+      }
+    },
+    {
+      "slug": "smart-contract",
+      "title": "Smart contract",
+      "files": {
+        "light": "assets/png/light/smart-contract.png"
+      },
+      "sha256": {
+        "light": "f9fc0861b3ec5f161458e5913c7a43119b15aa235d7020d780506e6b9349cbb1"
+      },
+      "portable_glb": {
+        "path": "assets/glb/light/smart-contract.glb",
+        "role": "portable-glb",
+        "sha256": "bb5e6235419b71c9005ce37530d3193bd733d9b090e5dccc97da095111b814e7"
+      }
+    },
+    {
+      "slug": "nft-certificate",
+      "title": "NFT certificate",
+      "files": {
+        "light": "assets/png/light/nft-certificate.png"
+      },
+      "sha256": {
+        "light": "4eb5fb13202bda99610a93b1833b902d49534139e80f435e295bb3231f986096"
+      },
+      "portable_glb": {
+        "path": "assets/glb/light/nft-certificate.glb",
+        "role": "portable-glb",
+        "sha256": "f802f933ec48fbe2f668e7f7b0e4ea8f1f5208c99f2547cf8201828290239345"
+      }
+    }
+  ],
+  "model_contract": "portable-v1"
+}

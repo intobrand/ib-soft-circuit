@@ -1,0 +1,153 @@
+{
+  "name": "Soft Circuit \u00b7 Pearl Light",
+  "version": "1.0.0",
+  "geometry_included": false,
+  "files": [
+    {
+      "id": "resource:SKILL.md",
+      "path": "SKILL.md",
+      "media_type": "text/markdown",
+      "bytes": 6600,
+      "sha256": "aac46505a766d43b7d43b80398944f0e3c0272e1e4472a2f547d3db35709b016"
+    },
+    {
+      "id": "resource:examples/README.md",
+      "path": "examples/README.md",
+      "media_type": "text/markdown",
+      "bytes": 1363,
+      "sha256": "4cf7e80ea08008eac1ac03ba7c4b7f0ae0c555bb604c2202307f81f6e54324e1"
+    },
+    {
+      "id": "anchor:examples/ai-prompt.png",
+      "path": "examples/ai-prompt.png",
+      "media_type": "image/png",
+      "bytes": 272123,
+      "sha256": "5637020d30f1ff86bdcfeec0397f17aaa39c2e4bf4b42b951f238b83dfaa95e8",
+      "width_px": 1024,
+      "height_px": 1024,
+      "role": "finished original visual anchor only"
+    },
+    {
+      "id": "anchor:examples/blockchain.png",
+      "path": "examples/blockchain.png",
+      "media_type": "image/png",
+      "bytes": 618684,
+      "sha256": "f2c334e3af631b797533b84797e1d701d3130a3ddeb15aa11e368ceccf71fd22",
+      "width_px": 1024,
+      "height_px": 1024,
+      "role": "finished original visual anchor only"
+    },
+    {
+      "id": "anchor:examples/compute.png",
+      "path": "examples/compute.png",
+      "media_type": "image/png",
+      "bytes": 573637,
+      "sha256": "6870721c72139abd3f9554a65a6eba8c80dfd9eae48d0cf908d546b5d4fec915",
+      "width_px": 1024,
+      "height_px": 1024,
+      "role": "finished original visual anchor only"
+    },
+    {
+      "id": "anchor:examples/dashboard.png",
+      "path": "examples/dashboard.png",
+      "media_type": "image/png",
+      "bytes": 367900,
+      "sha256": "4a7f96aaa653b651f8d7486407970833f6f81233148a93c03f37e09c62c96375",
+      "width_px": 1024,
+      "height_px": 1024,
+      "role": "finished original visual anchor only"
+    },
+    {
+      "id": "anchor:examples/growth.png",
+      "path": "examples/growth.png",
+      "media_type": "image/png",
+      "bytes": 406992,
+      "sha256": "42ecf868219b06fd416684ad4162bff6240e67578e3588e55672ca159a274811",
+      "width_px": 1024,
+      "height_px": 1024,
+      "role": "finished original visual anchor only"
+    },
+    {
+      "id": "anchor:examples/token.png",
+      "path": "examples/token.png",
+      "media_type": "image/png",
+      "bytes": 373082,
+      "sha256": "11bea21a325107713059ac041667cb174691c9cc81ccd93e5d5f8ed6e0cc2677",
+      "width_px": 1024,
+      "height_px": 1024,
+      "role": "finished original visual anchor only"
+    },
+    {
+      "id": "resource:presets/BUILD.md",
+      "path": "presets/BUILD.md",
+      "media_type": "text/markdown",
+      "bytes": 5106,
+      "sha256": "61243712cd7dcdb206804ec132351313c01ccdf3b292f20cede51c74decd6494"
+    },
+    {
+      "id": "resource:presets/maps/Pearl-light-tent.hdr",
+      "path": "presets/maps/Pearl-light-tent.hdr",
+      "media_type": "image/vnd.radiance",
+      "bytes": 530481,
+      "sha256": "ff98567ebc75488425d3731998a816092b02ff319be2640e4504f34640d427d4"
+    },
+    {
+      "id": "resource:presets/maps/coral.hdr",
+      "path": "presets/maps/coral.hdr",
+      "media_type": "image/vnd.radiance",
+      "bytes": 298801,
+      "sha256": "62e998843fc6680879d291cd673c74c3ff4e62db7a88f81d73cba83972b9f38a"
+    },
+    {
+      "id": "resource:presets/maps/foil-grain.hdr",
+      "path": "presets/maps/foil-grain.hdr",
+      "media_type": "image/vnd.radiance",
+      "bytes": 150577,
+      "sha256": "91c05f5d23124189263632944af4ef05a92c87f4ed442a8a175ae5cbf2a40be8"
+    },
+    {
+      "id": "resource:presets/maps/foil-rough.hdr",
+      "path": "presets/maps/foil-rough.hdr",
+      "media_type": "image/vnd.radiance",
+      "bytes": 150577,
+      "sha256": "dd939c58840c22753a21b5066eb2d5135b0273c78fd20de42b27eaa0b656d2bb"
+    },
+    {
+      "id": "resource:presets/maps/iris.hdr",
+      "path": "presets/maps/iris.hdr",
+      "media_type": "image/vnd.radiance",
+      "bytes": 298801,
+      "sha256": "a63f3cc93f53eff8621eba657d88edabad74e63b3c91cf87136fe6adbde29a15"
+    },
+    {
+      "id": "resource:presets/maps/nylon-grain.hdr",
+      "path": "presets/maps/nylon-grain.hdr",
+      "media_type": "image/vnd.radiance",
+      "bytes": 150577,
+      "sha256": "29fa9f34ebac52b39786d4644c13163ccce36fa8dacaacbf9aa7bf010b589696"
+    },
+    {
+      "id": "resource:presets/maps/warm.hdr",
+      "path": "presets/maps/warm.hdr",
+      "media_type": "image/vnd.radiance",
+      "bytes": 298801,
+      "sha256": "54d0a75ba70f32a97f0d293dcbb38141d2a405b16ecbacb605847bc6f2e5f46e"
+    },
+    {
+      "id": "resource:presets/maps/weave-height.hdr",
+      "path": "presets/maps/weave-height.hdr",
+      "media_type": "image/vnd.radiance",
+      "bytes": 150577,
+      "sha256": "0c6cacbb0596eb027e5f59e96c6a84277e127b6156111584f4e1ae5831841ffe"
+    },
+    {
+      "id": "resource:presets/style-spec.json",
+      "path": "presets/style-spec.json",
+      "media_type": "application/json",
+      "bytes": 6237,
+      "sha256": "aa02ec77e666f161d0087eab039a44508a0605dbedd72cf5cf08c6f127605355"
+    }
+  ],
+  "delivery_contract_revision": 1,
+  "scope": "Design recipe and style resources only; package documentation and metadata are outside this index."
+}

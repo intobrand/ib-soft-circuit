@@ -1,0 +1,20 @@
+{
+  "name": "soft-circuit",
+  "display_name": "Soft Circuit · Pearl Light",
+  "version": "1.1.1",
+  "asset_library_version": "1.1.1",
+  "skill_version": "1.0.0",
+  "skill_delivery_revision": 1,
+  "edition": "Light",
+  "category": "3d",
+  "count": 30,
+  "png_size": [
+    1024,
+    1024
+  ],
+  "formats": [
+    "transparent RGBA PNG",
+    "portable glTF 2.0 GLB"
+  ],
+  "license": "LICENSE.txt"
+}

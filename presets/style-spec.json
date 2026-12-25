@@ -1,0 +1,318 @@
+{
+  "name": "Soft Circuit",
+  "slug": "soft-circuit",
+  "version": "1.0.0",
+  "edition": "Pearl Light",
+  "scope": {
+    "in": [
+      "AI product workflows",
+      "SaaS operations",
+      "Web3 business actions"
+    ],
+    "out": [
+      "mascots",
+      "consumer catalog products",
+      "animals",
+      "plants",
+      "full illustrations",
+      "brand marks"
+    ]
+  },
+  "construction": {
+    "closed_surfaces": true,
+    "solid_primary_depth_to_front_width": [
+      0.4,
+      0.55
+    ],
+    "exclude_from_ratio": [
+      "functional projection",
+      "controls",
+      "open tube assembly"
+    ],
+    "geometry": "Two closed convex skins on a restrained weld. Tension creases concentrate perpendicular to the rim or an inner corner and terminate before the quiet belly. Preserve real holes and contact.",
+    "example_normalized_membrane": [
+      [
+        0,
+        1
+      ],
+      [
+        0.46,
+        0.981
+      ],
+      [
+        0.73,
+        0.902
+      ],
+      [
+        0.88,
+        0.738
+      ],
+      [
+        0.951,
+        0.494
+      ],
+      [
+        0.979,
+        0.256
+      ],
+      [
+        0.992,
+        0.059
+      ],
+      [
+        1,
+        0.019
+      ]
+    ],
+    "profile_units": "[fraction of center-to-edge radius, fraction of half-thickness] for one supported convex cushion construction. Weld the two last rings. Adapt contour/section for tubes, contacts and true voids."
+  },
+  "palette_srgb": {
+    "coral": [
+      "#FF4F6B",
+      "#FF8CA6"
+    ],
+    "warm": [
+      "#FF4F6B",
+      "#FF9E7D",
+      "#FFE3D6"
+    ],
+    "iris": [
+      "#7662FF",
+      "#B2A4FF"
+    ],
+    "apricot": [
+      "#FF9E7D",
+      "#FFD6C2"
+    ],
+    "jelly": [
+      "#7CC4FF",
+      "#9A85FF"
+    ],
+    "milk": [
+      "#F9F7FF"
+    ],
+    "deep": [
+      "#523AE3",
+      "#E03460"
+    ]
+  },
+  "materials": {
+    "dyed_satin": {
+      "dye_maps": [
+        "coral.hdr",
+        "iris.hdr",
+        "warm.hdr"
+      ],
+      "base": "#FFFFFF",
+      "metallic": 0.085,
+      "roughness": 0.278,
+      "anisotropy": 0.32,
+      "sheen": 0.34,
+      "clearcoat": 0.175,
+      "subsurface": 0.052,
+      "sss_radius": 0.032,
+      "bump_map": "nylon-grain.hdr",
+      "bump": 0.075,
+      "texture_scale": 3.35
+    },
+    "iris_satin_detail": {
+      "base": "#7662FF",
+      "metallic": 0.085,
+      "roughness": 0.261,
+      "anisotropy": 0.28,
+      "sheen": 0.3,
+      "clearcoat": 0.19,
+      "subsurface": 0.04,
+      "sss_radius": 0.02,
+      "bump_map": "nylon-grain.hdr",
+      "bump": 0.056,
+      "texture_scale": 0.55
+    },
+    "pearl_silver": {
+      "base": "#F4F0FC",
+      "metallic": 0.963,
+      "roughness": 0.182,
+      "anisotropy": 0.19,
+      "clearcoat": 0.035,
+      "roughness_variation": 0.07,
+      "bump_map": "foil-grain.hdr",
+      "roughness_map": "foil-rough.hdr",
+      "texture_scale": 0.34,
+      "bump": 0.069
+    },
+    "flock": {
+      "base_options": [
+        "#F9F7FF",
+        "#FFB69A",
+        "#523AE3",
+        "#E03460"
+      ],
+      "bump_map": "weave-height.hdr",
+      "texture_scale": 0.4,
+      "bump": 0.235,
+      "roughness": 0.76,
+      "metallic": 0,
+      "sheen": 0.4,
+      "roughness_variation": 0.09,
+      "subsurface": 0.045,
+      "sss_radius": 0.022
+    },
+    "jelly": {
+      "neighbor_pairs_srgb": [
+        [
+          "#7CC4FF",
+          "#9A85FF"
+        ],
+        [
+          "#FF9E7D",
+          "#FFD6C2"
+        ],
+        [
+          "#FF4F6B",
+          "#FF8CA6"
+        ]
+      ],
+      "gradient_scale": 0.69,
+      "transmission": 0.56,
+      "ior": 1.39,
+      "depth": 0.48,
+      "roughness": 0.115,
+      "clearcoat": 0.24,
+      "metallic": 0.008,
+      "subsurface": 0
+    }
+  },
+  "camera": {
+    "projection": "perspective",
+    "horizontal_gate_mm": 36,
+    "focal_length_mm": [
+      75,
+      85
+    ],
+    "yaw_magnitude_deg": [
+      12,
+      20
+    ],
+    "pitch_deg": [
+      -6,
+      8
+    ],
+    "absolute_art_roll_deg": [
+      0,
+      15
+    ],
+    "projected_major_extent_fraction": [
+      0.69,
+      0.86
+    ],
+    "note": "Fix the functional bearing first; rotate for readability, not drama."
+  },
+  "studio": {
+    "world_map": "presets/maps/Pearl-light-tent.hdr",
+    "strength": 0.86,
+    "area_lights": [
+      [
+        "key",
+        [
+          -2.55,
+          -3.55,
+          3.28
+        ],
+        "#FFFAFA",
+        27,
+        [
+          3.15,
+          2.65
+        ]
+      ],
+      [
+        "shadow-side fill",
+        [
+          2.75,
+          -2.05,
+          0.94
+        ],
+        "#F3F1FF",
+        22,
+        [
+          2.65,
+          2.85
+        ]
+      ],
+      [
+        "lower bounce",
+        [
+          0.12,
+          -1.52,
+          -2.65
+        ],
+        "#FFF1F5",
+        25,
+        [
+          3.5,
+          2.9
+        ]
+      ],
+      [
+        "grazing rim",
+        [
+          1.6,
+          1.5,
+          2.08
+        ],
+        "#F6F4FF",
+        29,
+        [
+          0.77,
+          2.7
+        ]
+      ]
+    ],
+    "area_light_tuple": "[role, position XYZ, sRGB color, Bob power, size XY], all facing origin; Bob Z up, object width about two units",
+    "tonemap": "aces",
+    "exposure_ev": 0.2,
+    "bloom": 0,
+    "ground": false,
+    "transparent_background": true
+  },
+  "output": {
+    "edition": "Light only",
+    "native_png_resolution": [
+      1024,
+      1024
+    ],
+    "application_background": "#FAFAF8",
+    "preview_px": [
+      64,
+      128
+    ],
+    "test_render": {
+      "width": 360,
+      "height": 360,
+      "spp": 18,
+      "bounces": 6
+    },
+    "delivery_render": {
+      "spp_min": 142,
+      "spp_max": 230,
+      "spp_default": 160,
+      "bounces": 8,
+      "denoise": true
+    },
+    "folders": [
+      "PNG/Light",
+      "Portable-GLB"
+    ],
+    "internal_only": [
+      "editable model sources and full dependencies",
+      "application composites",
+      "comparison boards",
+      "validation reports"
+    ],
+    "renderer_native_glb": "transient conversion intermediate; exclude from package"
+  },
+  "manifest": "skill-resources.json",
+  "material_map_root": "presets/maps",
+  "delivery_contract_revision": 1,
+  "resource_path_base": "Package root containing SKILL.md"
+}
