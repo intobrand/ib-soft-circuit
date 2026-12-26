@@ -179,7 +179,8 @@
       "roughness": 0.115,
       "clearcoat": 0.24,
       "metallic": 0.008,
-      "subsurface": 0
+      "subsurface": 0,
+      "volume_absorption": "Tint the volume and tune density to optical thickness. Match the thin edge and saturated center."
     }
   },
   "camera": {
@@ -273,7 +274,27 @@
     "exposure_ev": 0.2,
     "bloom": 0,
     "ground": false,
-    "transparent_background": true
+    "transparent_background": true,
+    "front": "-Y",
+    "up": "Z",
+    "camera_and_key": "-Y side facing origin",
+    "relative_power": [
+      27,
+      22,
+      25,
+      29
+    ],
+    "cycles_reference": {
+      "width_m": 2,
+      "normalized_area_watts": [
+        270,
+        220,
+        250,
+        290
+      ],
+      "calibration": "Trial values in area_lights order. Scale together to match examples/ brightness."
+    },
+    "fallback_tonemap": "Filmic if ACES unavailable"
   },
   "output": {
     "edition": "Light only",
@@ -300,8 +321,8 @@
       "denoise": true
     },
     "folders": [
-      "PNG/Light",
-      "Portable-GLB"
+      "assets/png/light",
+      "assets/glb/light"
     ],
     "internal_only": [
       "editable model sources and full dependencies",
@@ -309,10 +330,25 @@
       "comparison boards",
       "validation reports"
     ],
-    "renderer_native_glb": "transient conversion intermediate; exclude from package"
+    "renderer_native_glb": "transient conversion intermediate; exclude from package",
+    "folders_scope": "Collection release only. Project work uses the requested directory."
   },
   "manifest": "skill-resources.json",
   "material_map_root": "presets/maps",
-  "delivery_contract_revision": 1,
-  "resource_path_base": "Package root containing SKILL.md"
+  "delivery_contract_revision": 2,
+  "resource_path_base": "Package root containing SKILL.md",
+  "dye_mapping": {
+    "maps": [
+      "coral.hdr",
+      "iris.hdr",
+      "warm.hdr"
+    ],
+    "space": "linear periodic",
+    "front_left_to_right_u": [
+      0.75,
+      0.25
+    ],
+    "v": 0.5,
+    "direction": "dark to light"
+  }
 }

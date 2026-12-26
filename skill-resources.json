@@ -1,5 +1,5 @@
 {
-  "name": "Soft Circuit \u00b7 Pearl Light",
+  "name": "Soft Circuit · Pearl Light",
   "version": "1.0.0",
   "geometry_included": false,
   "files": [
@@ -7,8 +7,8 @@
       "id": "resource:SKILL.md",
       "path": "SKILL.md",
       "media_type": "text/markdown",
-      "bytes": 6600,
-      "sha256": "aac46505a766d43b7d43b80398944f0e3c0272e1e4472a2f547d3db35709b016"
+      "bytes": 9167,
+      "sha256": "1d054d0a311cc3b261d912def32c5cc7a94b53fdd069b860bb3610660e21ca5d"
     },
     {
       "id": "resource:examples/README.md",
@@ -81,8 +81,8 @@
       "id": "resource:presets/BUILD.md",
       "path": "presets/BUILD.md",
       "media_type": "text/markdown",
-      "bytes": 5106,
-      "sha256": "61243712cd7dcdb206804ec132351313c01ccdf3b292f20cede51c74decd6494"
+      "bytes": 7731,
+      "sha256": "65f51f48b6be0c2ff4091d213e552f3f7980e187a43582acc3ac36db983ce097"
     },
     {
       "id": "resource:presets/maps/Pearl-light-tent.hdr",
@@ -144,10 +144,31 @@
       "id": "resource:presets/style-spec.json",
       "path": "presets/style-spec.json",
       "media_type": "application/json",
-      "bytes": 6237,
-      "sha256": "aa02ec77e666f161d0087eab039a44508a0605dbedd72cf5cf08c6f127605355"
+      "bytes": 7161,
+      "sha256": "43ab401385467a47a48b1de6d1a71854c658a6d2942bd73c868a8229bc3a3b1c"
+    },
+    {
+      "path": "README.md",
+      "id": "resource:README.md",
+      "media_type": "text/markdown",
+      "bytes": 1970,
+      "sha256": "51322e71a0d50a2e70c8e4edbf6b2c079ff914ec813ba7905a3d8f0090004dfb"
+    },
+    {
+      "path": "spec.json",
+      "id": "resource:spec.json",
+      "media_type": "application/json",
+      "bytes": 397,
+      "sha256": "cbeaa2a10951badf30a241d2e50155cecefd4a05e5dc47e95c964731aac18c6e"
+    },
+    {
+      "path": "LICENSE.txt",
+      "id": "resource:LICENSE.txt",
+      "media_type": "text/plain",
+      "bytes": 1066,
+      "sha256": "afaed98925f8722cc2b4dc26180c7cd0a2041780af28d2b5ae6baff1c79293ae"
     }
   ],
-  "delivery_contract_revision": 1,
-  "scope": "Design recipe and style resources only; package documentation and metadata are outside this index."
+  "delivery_contract_revision": 2,
+  "scope": "All Skill files except this index. Paths relative to SKILL.md."
 }
